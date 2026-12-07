@@ -188,3 +188,43 @@ button:disabled {
     column-gap: 10px;
   }
 }
+
+/* Projects section */
+.projects {
+  max-width: 650px;
+  margin: 0 auto 55px;
+}
+
+.projects h2 {
+  font-family: Georgia, serif;
+  margin-bottom: 18px;
+}
+
+.project-card {
+  display: block;
+  padding: 24px;
+  background: white;
+  border: 1px solid #e8e5df;
+  border-radius: 14px;
+  text-decoration: none;
+  color: #292929;
+  transition: border-color 0.2s, transform 0.2s;
+}
+
+.project-card:hover {
+  border-color: #aaa49a;
+  transform: translateY(-3px);
+}
+
+.project-card h3 {
+  font-family: Georgia, serif;
+  font-size: 20px;
+  margin: 0 0 10px;
+}
+
+.project-card p {
+  color: #888;
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 0;
+}

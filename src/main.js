@@ -5,7 +5,7 @@ import { supabase } from './supabase.js'
 document.querySelector('#app').innerHTML = `
   <header>
     <h2>aayushma.</h2>
-    <p> post whateva u want to</p>
+  
   </header>
 
   <main>
@@ -30,7 +30,21 @@ document.querySelector('#app').innerHTML = `
         <button id="postButton">Post</button>
       </div>
     </section>
+<section class="projects">
+  <h2> My Version of the Gita.</h2>
 
+  <a
+    href="https://aayushmaadhikari.com.np/gita/"
+    class="project-card"
+    target="_blank"
+    rel="noopener noreferrer"
+  >
+    <div>
+      <h3>Bhagavad Gita Graph ↗</h3>
+      
+    </div>
+  </a>
+</section>
     <h2 class="feed-title">Explore</h2>
     <section id="feed" class="feed"></section>
   </main>
