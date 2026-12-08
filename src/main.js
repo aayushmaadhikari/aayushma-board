@@ -31,7 +31,7 @@ document.querySelector('#app').innerHTML = `
       </div>
     </section>
 <section class="projects">
-  <h2> My Version of the Gita.</h2>
+  <h2> My Version of the Gita; made it more girly.</h2>
 
   <a
     href="https://aayushmaadhikari.com.np/gita/"
