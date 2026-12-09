@@ -4,7 +4,7 @@ import { supabase } from './supabase.js'
 
 document.querySelector('#app').innerHTML = `
   <header>
-    <h2>aayushma.</h2>
+    <h2>आयुस्मा/Aayushma</h2>
   
   </header>
 
